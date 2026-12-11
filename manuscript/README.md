@@ -1,5 +1,9 @@
 # Manuscript
 
-Place the current author-approved manuscript PDF and editable DOCX in this directory.
+The current manuscript PDF is:
 
-The manuscript should be checked against the final analysis outputs and reference list before submission. Do not treat an unreviewed draft as a final publication.
+- [Red Blood Cell Omega 3 Status and PFAS Associations with hsCRP in US Adults](PFAS_Omega3_hsCRP_Manuscript_Updated.pdf)
+
+**Status:** Unpublished manuscript. Repository availability does not indicate journal submission, peer review, or acceptance.
+
+Before submission, check that the manuscript, tables, figures, references, and reported sample sizes correspond to the same final analysis run. Do not silently edit manuscript findings when updating code or outputs.
