@@ -1,21 +1,9 @@
 # Results
 
-This directory is reserved for manuscript-aligned, reviewed outputs.
+All study results, including the tables and figures, are presented within the manuscript PDF:
 
-## Inclusion rules
+[Open the manuscript](../manuscript/PFAS_Omega3_hsCRP_Manuscript_Updated.pdf)
 
-Only include outputs regenerated from the final notebook run and checked against the manuscript. Prefer aggregate tables and publication figures.
+No separate tables or figures are maintained for this project. This directory is retained only to make the repository structure explicit; no additional result files are expected.
 
-Do not upload:
-
-- Raw NHANES XPT source files.
-- Participant-level merged or analysis datasets.
-- The exported PFAS detection-flag table affected by the sentinel-value import issue.
-- Unreviewed exploratory outputs that are not described in the manuscript.
-
-## Suggested organisation
-
-- `tables/`: descriptive statistics, primary interaction estimates, FDR results, and sensitivity analyses.
-- `figures/`: final interaction plots and model diagnostics selected for the manuscript.
-
-For each output, preserve its original values and document the analytic sample, model, weighting status, and version. Do not modify statistical results merely to improve presentation.
+The analysis notebook contains the computational workflow. Do not create duplicate result files or add unreviewed exploratory outputs unless the manuscript or project scope is deliberately revised.
