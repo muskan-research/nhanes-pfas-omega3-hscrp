@@ -8,7 +8,7 @@ This repository contains the manuscript and analysis workflow for a cross-sectio
 
 ## Start here
 
-1. **[Read the manuscript (PDF)](manuscript/PFAS_Omega3_hsCRP_Manuscript_Updated.pdf)**
+1. **[Read the manuscript (PDF)](manuscript/PFAS_Omega3_hsCRP_Manuscript_Updated.pdf)** — includes the study's tables and figures.
 2. **[Open the cleaned analysis notebook](analysis/NHANES_PFAS_Omega3_Analysis_Clean.ipynb)**
 3. **[Review data sources and provenance](data_sources.md)**
 4. **[Review reproducibility notes](documentation/reproducibility.md)**
@@ -37,9 +37,9 @@ These findings are cross-sectional and should not be interpreted as evidence of 
 
 | Directory / file | Contents |
 |---|---|
-| `manuscript/` | Current manuscript PDF and manuscript notes |
+| `manuscript/` | Manuscript PDF, which contains the study tables and figures |
 | `analysis/` | Cleaned Jupyter notebook and analysis instructions |
-| `results/` | Curated, reviewed tables and figures (to be populated after output audit) |
+| `results/` | Note explaining that all results are presented within the manuscript; no separate tables or figures are maintained |
 | `documentation/` | Reproducibility and methods notes |
 | `data_sources.md` | NHANES source files and survey design provenance |
 | `CITATION.cff` | Citation metadata |
