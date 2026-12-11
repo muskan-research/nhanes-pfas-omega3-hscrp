@@ -1,8 +1,14 @@
 # Red Blood Cell Omega-3 Status, PFAS, and hsCRP
 
-**NHANES August 2021–August 2023**
+**NHANES August 2021–August 2023**  
+**Author:** Muskan Kaushal · Independent Researcher
 
-This repository documents an independent, cross-sectional analysis examining whether red blood cell (RBC) EPA + DHA status modifies associations between five serum per- and polyfluoroalkyl substances (PFAS) and high-sensitivity C-reactive protein (hsCRP) among US adults aged 20 years and older.
+This public repository documents a cross-sectional analysis examining whether red blood cell (RBC) EPA + DHA status modifies associations between five serum per- and polyfluoroalkyl substances (PFAS) and high-sensitivity C-reactive protein (hsCRP) among US adults aged 20 years and older.
+
+## Read the manuscript
+
+- [Manuscript (Markdown text version)](manuscript/Manuscript_text_version.md)
+- The formatted PDF manuscript and executable analysis notebook are intended companion files; see the repository's **manuscript/** and **analysis/** folders as these are added.
 
 ## Research question
 
@@ -18,44 +24,39 @@ Does RBC omega-3 status modify the association between individual serum PFAS con
 - **Models:** Separate survey-weighted linear regression models for each PFAS, with PFAS × Omega-3 Index interaction terms.
 - **Survey design:** PFAS subsample weight `WTSPF2YR`, strata `SDMVSTRA`, and primary sampling units `SDMVPSU`.
 
-## Main findings (current manuscript version)
+## Main findings
 
 The primary adjusted models did not provide statistically significant evidence that RBC omega-3 status modified associations between any of the five PFAS compounds and hsCRP. In the hsCRP-restricted sensitivity analysis, the n-PFOA interaction was nominally significant but did not remain significant after false-discovery-rate correction. Exploratory inverse-probability-weighted estimates were not statistically significant and should be interpreted cautiously.
 
 These findings are cross-sectional and should not be interpreted as evidence of causality or as proof that omega-3 status has no biological modifying effect.
 
-## Repository contents
+## Repository structure
 
-- `manuscript/`: manuscript files.
-- `analysis/`: analysis code and computational workflow, where available.
+- `manuscript/`: manuscript text and publication files.
+- `analysis/`: analysis code and computational workflow.
 - `results/`: selected tables and figures.
-- `documentation/`: NHANES data provenance and reproducibility information.
+- `documentation/`: methods, reproducibility notes, and software environment.
+- `data_sources.md`: provenance for public NHANES source files.
 
-## Data availability
+## Data availability and privacy
 
-The underlying NHANES public-use data are available from the [CDC/NCHS NHANES August 2021–August 2023 cycle](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?cycle=2021-2023). This repository does not redistribute the NHANES source XPT files. The analysis workflow retrieves the six required public-use files directly from CDC/NCHS.
+The underlying NHANES public-use data are available from the [CDC/NCHS NHANES August 2021–August 2023 cycle](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?cycle=2021-2023). This repository does not redistribute the source XPT files. The analysis workflow retrieves the required public-use files directly from CDC/NCHS.
 
-## Reproducibility notes
+Do not commit private, identifiable, licensed, or otherwise restricted data. Derived participant-level files should be reviewed for disclosure and data-use considerations before publication.
 
-The analysis uses:
+## Reproducibility
 
-- `FAR_L.xpt` — RBC fatty acids (EPA and DHA)
-- `PFAS_L.xpt` — PFAS concentrations and PFAS subsample weight
-- `HSCRP_L.xpt` — hsCRP
-- `DEMO_L.xpt` — demographics, income-to-poverty ratio, strata, and PSU
-- `BMX_L.xpt` — BMI
-- `SMQ_L.xpt` — smoking questionnaire
+The analysis uses the NHANES files FAR_L, PFAS_L, HSCRP_L, DEMO_L, BMX_L, and SMQ_L. NHANES may revise public-use files; retain download dates, file checksums, and software versions for each analysis run. No missing biomarker or covariate values were imputed by the analysts, as described in the manuscript.
 
-No missing biomarker or covariate values are imputed. Results may change if CDC/NCHS revises source files; preserve the download audit and software environment for each analysis run.
+## Citation
 
-## Author and declarations
+Kaushal M. *Red Blood Cell Omega 3 Status and PFAS Associations with hsCRP in US Adults: NHANES August 2021 to August 2023.* Unpublished manuscript. See [CITATION.cff](CITATION.cff) for repository citation metadata.
 
-**Author:** Muskan Kaushal  
-**Affiliation:** Independent Researcher
+## Declarations
 
-**Funding:** This research received no external funding.  
-**Competing interests:** The author declares no competing interests.
+- **Funding:** No external funding.
+- **Competing interests:** The author declares no competing interests.
 
 ## Research status
 
-This repository is a research record for transparency and reproducibility. The analysis and manuscript should be considered a work in progress until methods, results, references, and reporting details have been independently checked and the manuscript is finalized for submission.
+This repository is a research record for transparency and reproducibility. The manuscript should be described as an unpublished manuscript or preprint unless and until it is formally posted or published. Repository availability does not imply peer review or journal acceptance.
